@@ -1,0 +1,141 @@
+# Open Parties And Claims Guide for TEAW 5
+<sub>Updated 2026-12-4</sub>
+
+<!-- Take screenshots of menus with /tp {username} -8893 64 -2834 90 0 and then don't move the mouse-->
+
+
+
+## Table of Contents
+* [Preface](#preface)
+* [Intro](#intro)
+* [Parties](#parties)
+  * [Party Details](#party-details)
+  * [Party Ranks](#party-ranks)   
+  * [Party Chat](#party-chat)
+* [Claims](#claims)
+  * [Claim Details](#claim-details)  
+  * [Claim Configs](#claim-configs) 
+  * [Sub-configs](#sub-configs) 
+  * [Groups](#groups) 
+  * [Sub-config & Group Details](#sub-config--group-details)
+  * [Create Machinery & Claims](#create-machinery--claims)
+  * [Aeronautics Vehicles](#aeronautics-vehicles)  
+  
+
+
+## Preface
+On TEAW 5, we use the OPAC mod for managing claims and groups of players. 
+If you played on v4, then you were familiar with Towny. OPAC is replacing Towny for many reasons,
+the main one being mod compatibility. We also like how OPAC integrates well with Xaero's World Map. Since OPAC is extremely powerful, this guide will help to walk you
+through its usage. Its pretty long, so take advantage of the Table of Contents above! Please note that our version of OPAC
+has heavy changes to the config, so it might work differently than how you would expect if you have previous experience with OPAC. 
+
+This guide is open source, if you would like to make improvements, make a pull request!
+
+
+
+## Intro
+Before you can claim land, you must first understand the architecture of OPAC. Its organized into a system
+of parties, which are groups of players. Being in a party lets you claim land and ally with other parties. Parties are essentially what used to be towns in Towny. By allying with other parties, you can create a group of players (what used to be a nation in Towny). 
+
+Before we get started, open your keybinds page in the game and bind the "Open Parties and Claims Menu" to
+a key of your choosing. Once pressed, you will be met with the following screen (shown below). Its your
+main hub for managing parties, claims, configs, groups, ranks, and more.
+
+![OPAC Main Menu](./imgs/1.png)
+
+
+
+
+## Parties
+Create a party by clicking on the create button in the OPAC menu. Here you can give it a name, such as
+the name of your town or clan. You can also invite or kick people from the party, and assign them ranks.
+
+![Party Menu](./imgs/2.png)
+
+### Party Details
+* 8 people can be in a party at a time
+* Parties can ally with 8 other parties
+* Parties get deleted if nobody in the party logs in for 1 year
+* Party owned claims expire if nobody in the party logs in for 1 year (they remain, but can be over-claimed by anyone. Game Masters may delete expired claims periodically)
+
+### Party Ranks
+Ranks let you assign a few key roles to people in your party. Click on a player in the party screen to set their rank.
+
+* `ADMIN`: has near total access to the party and its options. Admins can claim, change config settings, and add or remove players.
+They cannot disband or transfer party ownership.
+* `MODERATOR`: has basic member management perms. They can invite or kick lower ranking players.
+* `CLAIMER`: as the name states, they can claim and unclaim chunks for the party. 
+* `MEMBER`: the default. You can give this to a player with a higher rank to take away their permissions for example.
+
+### Party Chat
+If you only want members of your party to see a chat message, use the command `/opm {message}`. This unfortunately has to be used each time you want to send a party only message. 
+In a future update, there will be a command to toggle the party chat state so you don't need to use the `/opm` command each time.
+
+
+
+## Claims
+Claims are owned by the party, and as such, are technically owned by the party leader. Each claim protects protects a chunk, and can be configured to allow for certain permissions. 
+Before you can start claiming, you need to put down an anchor claim first. This serves as the central claim point. You can only claim within a certain distance of the anchor claim.
+
+> [!WARNING]
+> Anchor claims cannot be moved once placed down. You will need to unclaim and reclaim everything if you need to move it. Make sure to place it in the right spot the first time!
+
+> [!TIP]
+> You can use the World Map to claim large areas at a time by right-clicking and dragging. 
+
+### Claim Details
+* A single-person party gets 128 claims
+* Each additional party member grants an additional 64 claims. This means a full party can claim 576 chunks (128 + (7*64)).
+* Each party gets 1 anchor claim, with a range of 12 chunks (in one direction).
+    * That means every claim of the party must be within 12 chunks of the anchor.
+
+### Claim Configs
+Claims are highly configurable via the `My Player Config` screen (shown below). You can grant, revoke, and toggle all sorts of settings! The default config is called `main`, and has what we think are reasonable defaults. Some options you are not able to change.
+
+> [!TIP]
+> This is the place where you can change your party color and name, which we highly recommend doing. 
+
+![Player Claims Config Menu](./imgs/3.png)
+
+### Sub-configs
+Sub-configs let you have different settings for different groups of claims. This is useful for example if you don't want 
+monsters to spawn in your normal claims, but want to create a mob-spawner plot where they can spawn. You can change the active
+sub-config from the main OPAC menu, or the Player Config screen. 
+
+Just don't forget to select the right config when claiming, or you may have to start over!
+
+### Groups
+The Player Groups menu (shown below) lets you fine tune permissions even more. You can create groups of players, name those groups, and then use that group name as permission group
+for some config options. If this is overwhelm, you can probably just ignore this for now, its only for very granular control over permissions.
+
+![Player Groups Menu](./imgs/4.png)
+
+### Sub-config & Group Details
+* Players can have 4 different sub-configs (this means 5 different plot types essentially)
+* Players can have 4 different groups
+
+### Create Machinery & Claims
+If you were here for the the first year or two of TEAW v4, you know that certain Create blocks did not play well with Towny's protections.
+OPAC is much better in this regard in that it mostly just works, but its not perfect. 
+
+Deployers, harvesters, ploughs, cart contraptions, and mechanical pistons generally work fine inside of claims, 
+except for <ins>**one block inward from the chunk boundary on a claim border.**</ins> In other words, if your Create device is in your claim, 
+but *right next* to the wilderness or another claim, it will not work.
+
+This is due to how OPAC handles grief protection and is a feature, not a bug™. If you run into this, the easiest fix is to extend your claim
+by one chunk, or to move the device that isn't working one block inwards.
+
+
+### Aeronautics Vehicles
+You cannot claim or protect sub-levels/Aeronautics vehicles currently. We had considered the [Create Aeronautics: Claims](https://modrinth.com/mod/aeroclaims) mod, but decided against it
+for the reasons listed below. If there is demand for it, we may add the mod in a future update.
+
+* Only party owners could enable claims on ships
+* Party owners would own any claimed ship
+* Its kind of janky
+
+An assembled or docked ship can still be interacted with when inside of a claim by people who do not have permissions in that claim. 
+To protect your ship, we suggest complete disassembly, or parking the ship inside of a sealed hangar. 
+
+
