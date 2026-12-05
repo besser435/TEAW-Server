@@ -30,7 +30,7 @@ the main one being mod compatibility. We also like how OPAC integrates well with
 through its usage. Its pretty long, so take advantage of the Table of Contents above! Please note that our version of OPAC
 has heavy changes to the config, so it might work differently than how you would expect if you have previous experience with OPAC. 
 
-This guide is open source, if you would like to make improvements, make a pull request!
+If you notice an error in this guide or would like to suggest an improvement, please let us know, we will make it worth your while. 
 
 
 
