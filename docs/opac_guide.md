@@ -52,6 +52,11 @@ main hub for managing parties, claims, configs, groups, ranks, and more.
 Create a party by clicking on the create button in the OPAC menu. Here you can give it a name, such as
 the name of your town or clan. You can also invite or kick people from the party, and assign them ranks.
 
+> [!IMPORTANT]
+> Please change your party name to something creative! Perhaps the name of the place you occupy, or something else.
+> You can change it in the party menu by clicking on the pencil icon. 
+
+
 ![Party Menu](./imgs/2.png)
 
 ### Party Details
@@ -95,7 +100,7 @@ Before you can start claiming, you need to put down an anchor claim first. This 
 Claims are highly configurable via the `My Player Config` screen (shown below). You can grant, revoke, and toggle all sorts of settings! The default config is called `main`, and has what we think are reasonable defaults. Some options you are not able to change.
 
 > [!TIP]
-> This is the place where you can change your party color and name, which we highly recommend doing. 
+> We highly encourage you to change your claim color to one of your liking. Search for "color" in the config and set it to whatever fits you!
 
 ![Player Claims Config Menu](./imgs/3.png)
 
