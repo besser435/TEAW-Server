@@ -6,5 +6,5 @@ For info about the server panel, operating system, and networking, see [panel-an
 
 For info about the actual game and config files, see [game-config.md](docs/game-config.md)
 
-
+[Open Parties And Claims Guide for TEAW 5](docs/opac_guide.md)
 
