@@ -29,6 +29,7 @@ If you played on v4, then you were familiar with Towny. OPAC is replacing Towny 
 the main one being mod compatibility. We also like how OPAC integrates well with Xaero's World Map. Since OPAC is extremely powerful, this guide will help to walk you
 through its usage. Its pretty long, so take advantage of the Table of Contents above! Please note that our version of OPAC
 has heavy changes to the config, so it might work differently than how you would expect if you have previous experience with OPAC. 
+You can view the official guide on the [OPAC Mod Page](https://modrinth.com/mod/open-parties-and-claims).
 
 If you notice an error in this guide or would like to suggest an improvement, please let us know, we will make it worth your while. 
 
@@ -99,9 +100,10 @@ Claims are highly configurable via the `My Player Config` screen (shown below). 
 ![Player Claims Config Menu](./imgs/3.png)
 
 ### Sub-configs
-Sub-configs let you have different settings for different groups of claims. This is useful for example if you don't want 
-monsters to spawn in your normal claims, but want to create a mob-spawner plot where they can spawn. You can change the active
+Sub-configs let you have different settings for different groups of claims, it essentially lets you make plots. You can change the active
 sub-config from the main OPAC menu, or the Player Config screen. 
+
+Say for example you want to have a monster spawner plot. Create a new profile, claim with that profile, and adjust its settings to let monsters spawn.
 
 Just don't forget to select the right config when claiming, or you may have to start over!
 
