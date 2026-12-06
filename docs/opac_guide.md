@@ -1,5 +1,5 @@
 # Open Parties And Claims Guide for TEAW 5
-<sub>Updated 2026-12-4</sub>
+<sub>Updated 2026-12-6</sub>
 
 <!-- Take screenshots of menus with /tp {username} -8893 64 -2834 90 0 and then don't move the mouse-->
 
@@ -50,7 +50,7 @@ main hub for managing parties, claims, configs, groups, ranks, and more.
 
 ## Parties
 Create a party by clicking on the create button in the OPAC menu. Here you can give it a name, such as
-the name of your town or clan. You can also invite or kick people from the party, and assign them ranks.
+the name of your town. You can also invite or kick people from the party, and assign them ranks.
 
 > [!IMPORTANT]
 > Please change your party name to something creative! Perhaps the name of the place you occupy, or something else.
@@ -62,8 +62,8 @@ the name of your town or clan. You can also invite or kick people from the party
 ### Party Details
 * 8 people can be in a party at a time
 * Parties can ally with 8 other parties
-* Parties get deleted if nobody in the party logs in for 1 year
-* Party owned claims expire if nobody in the party logs in for 1 year (they remain, but can be over-claimed by anyone. Game Masters may delete expired claims periodically)
+* Parties get deleted if nobody in the party logs in for 6 months
+* Party owned claims expire if nobody in the party logs in for 6 months (they remain, but can be over-claimed by anyone. Game Masters may delete expired claims periodically)
 
 ### Party Ranks
 Ranks let you assign a few key roles to people in your party. Click on a player in the party screen to set their rank.
@@ -75,8 +75,8 @@ They cannot disband or transfer party ownership.
 * `MEMBER`: the default. You can give this to a player with a higher rank to take away their permissions for example.
 
 ### Party Chat
-If you only want members of your party to see a chat message, use the command `/opm {message}`. This unfortunately has to be used each time you want to send a party only message. 
-In a future update, there will be a command to toggle the party chat state so you don't need to use the `/opm` command each time.
+If you only want members of your party to see a chat message, use the command `/opm {message}`. Alternatively, you can use the `/pc` command to toggle the party chat
+state so you don't need to use `/opm` every time (this functionality is added by an addon and might not work perfectly).
 
 
 
