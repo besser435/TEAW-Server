@@ -72,7 +72,8 @@ When creating new users, ensure they reset their passwords, and have as few perm
 * `24454/UDP` TEAW Earth Simple Voice Chat
 * `1815/TCP`  TEAW Earth Voting Rewards
 * `25505/TCP/UDP` TEAW Aeronautics Server (UDP for Sable networking)
-* `25575/TCP` DIET World Test Minecraft
+* `25575/TCP` DIET Test World
+* `8101` DIET Test World Bluemap
 * `22000/TCP` SSH
 * `5001/TCP from backup server IP` Backup service
 
