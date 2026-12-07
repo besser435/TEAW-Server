@@ -1,5 +1,5 @@
 # Open Parties And Claims Guide for TEAW 5
-<sub>Updated 2026-12-6</sub>
+<sub>Updated 2026-12-26</sub>
 
 <!-- Take screenshots of menus with /tp {username} -8893 64 -2834 90 0 and then don't move the mouse-->
 
@@ -143,6 +143,7 @@ for the reasons listed below. If there is demand for it, we may add the mod in a
 * Its kind of janky
 
 An assembled or docked ship can still be interacted with when inside of a claim by people who do not have permissions in that claim. 
+People can disassemble ships with physics assemblers when they do not have permission in a claim to do so, but cannot re-assemble a ship.
 To protect your ship, we suggest complete disassembly, or parking the ship inside of a sealed hangar. 
 
 
