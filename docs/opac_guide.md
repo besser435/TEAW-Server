@@ -20,8 +20,8 @@
   * [Sub-config & Group Details](#sub-config--group-details)
   * [Create Machinery & Claims](#create-machinery--claims)
   * [Aeronautics Vehicles](#aeronautics-vehicles)  
-  
-
+  * [Misc. Protection Notes](#Misc-Protection-Notes)   
+  * [Operating a Shop With Create's Table Cloths](#Operating-a-Shop-With-Creates-Table-Cloths) 
 
 ## Preface
 On TEAW 5, we use the OPAC mod for managing claims and groups of players. 
@@ -44,6 +44,7 @@ a key of your choosing. Once pressed, you will be met with the following screen 
 main hub for managing parties, claims, configs, groups, ranks, and more.
 
 ![OPAC Main Menu](./imgs/1.png)
+<sub>Figure 1: OPAC Main Menu</sub>
 
 
 
@@ -58,6 +59,7 @@ the name of your town. You can also invite or kick people from the party, and as
 
 
 ![Party Menu](./imgs/2.png)
+<sub>Figure 2: Party Menu</sub>
 
 ### Party Details
 * 8 people can be in a party at a time
@@ -103,6 +105,7 @@ Claims are highly configurable via the `My Player Config` screen (shown below). 
 > We highly encourage you to change your claim color to one of your liking. Search for "color" in the config and set it to whatever fits you!
 
 ![Player Claims Config Menu](./imgs/3.png)
+<sub>Figure 3: Player Claims Config Menu</sub>
 
 ### Sub-configs
 Sub-configs let you have different settings for different groups of claims, it essentially lets you make plots. You can change the active
@@ -117,6 +120,7 @@ The Player Groups menu (shown below) lets you fine tune permissions even more. Y
 for some config options. If this is overwhelm, you can probably just ignore this for now, its only for very granular control over permissions.
 
 ![Player Groups Menu](./imgs/4.png)
+<sub>Figure 4: Player Groups Menu</sub>
 
 ### Sub-config & Group Details
 * Players can have 4 different sub-configs (this means 5 different plot types essentially)
@@ -147,3 +151,24 @@ People can disassemble ships with physics assemblers when they do not have permi
 To protect your ship, we suggest complete disassembly, or parking the ship inside of a sealed hangar. 
 
 
+### Misc. Protection Notes
+There are a few items that can be interacted with in a claim regardless of if a player has permission or not:
+
+* Gravestones can always be broken
+* Create's Table Cloths can be right clicked **with an empty hand** to get a shopping list
+  * This has the side effect that decorative table cloths (ones that are not set up as shops) are not protected. Displayed items can be stolen. 
+  Use Display Cases instead if you want to show off an item but keep it protected. 
+
+
+### Operating a Shop With Create's Table Cloths
+Since people generally cannot break Create packages or take them from Depots and such, you need to break the packages with a Mechanical Saw,
+and drop the sold items on the ground for your customer to pick up (pictured below). This is less than ideal, but it works.
+
+You must also use a Blaze Burner as the shop keeper (pictured below). This is because normal Shop Keeper mobs have right click protections, 
+so players would not be able to give them their shopping list. Blaze Burners have this needed claim exemption.
+
+Keep in mind that anyone with permissions can take your payment from the Stock ticker. If you want to limit who has access, create a custom claim config so that only trusted
+players can withdraw the payment.
+
+![Recommended Shop Setup](./imgs/5.png)
+<sub>Figure 5: Recommended Shop Setup (note the Blaze Keeper and the Package Saw)</sub>
