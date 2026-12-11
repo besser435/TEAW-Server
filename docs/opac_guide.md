@@ -51,11 +51,11 @@ main hub for managing parties, claims, configs, groups, ranks, and more.
 
 ## Parties
 Create a party by clicking on the create button in the OPAC menu. Here you can give it a name, such as
-the name of your town. You can also invite or kick people from the party, and assign them ranks.
+the name of your geographical area or group name. You can also invite or kick people from the party and assign them ranks.
 
 > [!IMPORTANT]
 > Please change your party name to something creative! Perhaps the name of the place you occupy, or something else.
-> You can change it in the party menu by clicking on the pencil icon. 
+> You can change it in the party menu by clicking on the pencil icon. The default name is just `{your username}'s party`, and that's really boring!
 
 
 ![Party Menu](./imgs/2.png)
@@ -78,7 +78,7 @@ They cannot disband or transfer party ownership.
 
 ### Party Chat
 If you only want members of your party to see a chat message, use the command `/opm {message}`. Alternatively, you can use the `/pc` command to toggle the party chat
-state so you don't need to use `/opm` every time (this functionality is added by an addon and might not work perfectly).
+state so you don't need to use `/opm` every time (this functionality is added by the TEAW Utils mod and might not work perfectly).
 
 
 
@@ -117,7 +117,7 @@ Just don't forget to select the right config when claiming, or you may have to s
 
 ### Groups
 The Player Groups menu (shown below) lets you fine tune permissions even more. You can create groups of players, name those groups, and then use that group name as permission group
-for some config options. If this is overwhelm, you can probably just ignore this for now, its only for very granular control over permissions.
+for some config options. If this is overwhelming you can probably just ignore this for now, its only for very granular control over permissions.
 
 ![Player Groups Menu](./imgs/4.png)
 <sub>Figure 4: Player Groups Menu</sub>
@@ -167,7 +167,7 @@ and drop the sold items on the ground for your customer to pick up (pictured bel
 You must also use a Blaze Burner as the shop keeper (pictured below). This is because normal Shop Keeper mobs have right click protections, 
 so players would not be able to give them their shopping list. Blaze Burners have the required claim exemption.
 
-Keep in mind that by default, anyone in your party can take the payments from the Stock ticker. If you want to limit who has access, create a custom claim config so that only trusted
+Keep in mind that by default, anyone in your party can take the payments from the Stock Ticker. If you want to limit who has access, create a custom claim config so that only trusted
 players can withdraw the payment.
 
 ![Recommended Shop Setup](./imgs/5.png)
