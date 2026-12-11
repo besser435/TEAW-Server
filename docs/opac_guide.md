@@ -155,7 +155,7 @@ To protect your ship, we suggest complete disassembly, or parking the ship insid
 There are a few items that can be interacted with in a claim regardless of if a player has permission or not:
 
 * Gravestones can always be broken
-* Create's Table Cloths can be right clicked **with an empty hand** to get a shopping list
+* Create's Table Cloths can be right clicked to get a shopping list
   * This has the side effect that decorative table cloths (ones that are not set up as shops) are not protected. Displayed items can be stolen. 
   Use Display Cases instead if you want to show off an item but keep it protected. 
 
@@ -165,9 +165,9 @@ Since people generally cannot break Create packages or take them from Depots and
 and drop the sold items on the ground for your customer to pick up (pictured below). This is less than ideal, but it works.
 
 You must also use a Blaze Burner as the shop keeper (pictured below). This is because normal Shop Keeper mobs have right click protections, 
-so players would not be able to give them their shopping list. Blaze Burners have this needed claim exemption.
+so players would not be able to give them their shopping list. Blaze Burners have the required claim exemption.
 
-Keep in mind that anyone with permissions can take your payment from the Stock ticker. If you want to limit who has access, create a custom claim config so that only trusted
+Keep in mind that by default, anyone in your party can take the payments from the Stock ticker. If you want to limit who has access, create a custom claim config so that only trusted
 players can withdraw the payment.
 
 ![Recommended Shop Setup](./imgs/5.png)
