@@ -93,10 +93,10 @@ Before you can start claiming, you need to put down an anchor claim first. This 
 > You can use the World Map to claim large areas at a time by right-clicking and dragging. 
 
 ### Claim Details
-* A single-person party gets 128 claims
-* Each additional party member grants an additional 64 claims. This means a full party can claim 576 chunks (128 + (7*64)).
-* Each party gets 1 anchor claim, with a range of 12 chunks (in one direction).
-    * That means every claim of the party must be within 12 chunks of the anchor.
+* A party starts with 256 claims
+* Each additional party member grants an additional 64 claims. This means a full party can claim 704 chunks (256 + (7*64)).
+* Each party gets 1 anchor claim, with a range of 13 chunks (in one direction).
+    * That means every claim of the party must be within 13 chunks of the anchor.
 
 ### Claim Configs
 Claims are highly configurable via the `My Player Config` screen (shown below). You can grant, revoke, and toggle all sorts of settings! The default config is called `main`, and has what we think are reasonable defaults. Some options you are not able to change.
