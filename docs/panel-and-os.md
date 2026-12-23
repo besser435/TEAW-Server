@@ -68,14 +68,17 @@ When creating new users, ensure they reset their passwords, and have as few perm
 - `sudo ufw allow 25565/tcp` open a port
 - `ufw delete` delete a rule
 
-* `25565/TCP/UDP` TEAW Earth Minecraft (UDP for Sable networking)
+TEAW Earth:
+* `25565` TEAW Earth Minecraft (UDP for Sable networking)
 * `24454/UDP` TEAW Earth Simple Voice Chat
-* `1815/TCP`  TEAW Earth Voting Rewards
-* `25505/TCP/UDP` TEAW Aeronautics Server (UDP for Sable networking)
-* `25575/TCP` DIET Test World
+
+DIET Server:
+* `25575` DIET Test World
 * `8101` DIET Test World Bluemap
+
+Misc:
 * `22000/TCP` SSH
-* `5001/TCP from backup server IP` Backup service
+* `5001/TCP from IP` Backup service
 
 ## Cloudflare Tunnels
 Le tunnels:
