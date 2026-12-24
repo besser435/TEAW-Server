@@ -1,3 +1,3 @@
 AUTH_TOKEN = ""
-BACKUP_DIR = r"/var/opt/minecraft/crafty/crafty-4/backups/e97c3311-4330-4fb8-be4a-b74cfa6b734b/d9c5dd10-345d-4250-a5d6-4e7e49e415e2"
+BACKUP_DIR = r"/var/opt/minecraft/crafty/crafty-4/backups/922be342-bbf7-4f98-b2a4-c1523f7d2c31/4ee901c2-1a6e-44dc-8535-8a93649d1af1"
 MANUAL_BACKUP_DIR = r"/home/temp_teaw_backups"
