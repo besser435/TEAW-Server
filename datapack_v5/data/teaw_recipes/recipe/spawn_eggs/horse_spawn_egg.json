@@ -1,0 +1,30 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+        "BAB",
+        "A#A",
+        "LDL"
+    ],
+    "key": {
+        "A": {
+            "item": "minecraft:apple"
+        },
+        "B": {
+            "item": "minecraft:bone"
+        },
+        "#": {
+            "tag": "c:eggs"
+        },
+        "D": {
+            "item": "minecraft:diamond_block"
+        },
+        "L": {
+            "item": "minecraft:leather"
+        }
+    },
+    "result": {
+        "id": "minecraft:horse_spawn_egg",
+        "count": 2
+    }
+}

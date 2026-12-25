@@ -1,0 +1,30 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+        "BCB",
+        "C#C",
+        "LNL"
+    ],
+    "key": {
+        "C": {
+            "tag": "minecraft:villager_plantable_seeds"
+        },
+        "B": {
+            "item": "minecraft:bone"
+        },
+        "#": {
+            "tag": "c:eggs"
+        },
+        "N": {
+            "item": "minecraft:nether_star"
+        },
+        "L": {
+            "item": "minecraft:leather"
+        }
+    },
+    "result": {
+        "id": "minecraft:villager_spawn_egg",
+        "count": 2
+    }
+}

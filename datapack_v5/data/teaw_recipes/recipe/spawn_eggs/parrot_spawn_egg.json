@@ -1,0 +1,33 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+        "BSB",
+        "F#F",
+        "LDL"
+    ],
+    "key": {
+        "S": {
+            "tag": "minecraft:parrot_food"
+        },
+        "F": {
+            "item": "minecraft:feather"
+        },
+        "B": {
+            "item": "minecraft:bone"
+        },
+        "#": {
+            "tag": "c:eggs"
+        },
+        "D": {
+            "item": "minecraft:diamond_block"
+        },
+        "L": {
+            "item": "minecraft:leather"
+        }
+    },
+    "result": {
+        "id": "minecraft:parrot_spawn_egg",
+        "count": 1
+    }
+}

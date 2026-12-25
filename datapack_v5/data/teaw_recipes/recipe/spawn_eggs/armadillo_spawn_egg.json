@@ -1,0 +1,33 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+        "BCB",
+        "S#S",
+        "LDL"
+    ],
+    "key": {
+        "C": {
+            "item": "minecraft:leather_chestplate"
+        },
+        "S": {
+            "item": "minecraft:spider_eye"
+        },
+        "B": {
+            "item": "minecraft:bone"
+        },
+        "#": {
+            "tag": "c:eggs"
+        },
+        "D": {
+            "item": "minecraft:diamond_block"
+        },
+        "L": {
+            "item": "minecraft:leather"
+        }
+    },
+    "result": {
+        "id": "minecraft:armadillo_spawn_egg",
+        "count": 2
+    }
+}

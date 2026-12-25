@@ -1,0 +1,23 @@
+{
+  "logbegone": {
+    "phrases": [
+      "Missing textures in model create_connected:",
+      "Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_",
+      "Parsing error loading recipe createdeco:placard",
+	    "Error sending packet clientbound/minecraft:disconnect",
+      "from mod copycats because it already exists in",
+
+      "Xaero Minimap DimensionHighlightHandler ещё не создан",
+      "Подсветка границы мира зарегистрирована в Xaero World Map",
+      "Xaero World Map сессия ещё не готова",
+      "Xaero Minimap сессия ещё не готова",
+	  
+	    "Disconnecting VANILLA connection attempt",
+      "Channels "
+    ],
+    "regex": [
+	  "Disconnecting VANILLA connection attempt",
+	  "Channels "
+	]
+  }
+}

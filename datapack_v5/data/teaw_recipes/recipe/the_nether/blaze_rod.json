@@ -1,0 +1,18 @@
+{
+    "type": "create:filling",
+    "ingredients": [
+        {
+            "item": "minecraft:chain"
+        },
+        {
+            "type": "neoforge:single",
+            "amount": 250,
+            "fluid": "minecraft:lava"
+        }
+    ],
+    "results": [
+        {
+            "id": "minecraft:blaze_rod"
+        }
+    ]
+}

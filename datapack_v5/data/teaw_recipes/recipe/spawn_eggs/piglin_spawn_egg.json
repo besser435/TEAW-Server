@@ -1,0 +1,33 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+        "BSB",
+        "P#P",
+        "LNL"
+    ],
+    "key": {
+        "S": {
+            "item": "minecraft:golden_sword"
+        },
+        "P": {
+            "item": "minecraft:porkchop"
+        },
+        "B": {
+            "item": "minecraft:bone"
+        },
+        "#": {
+            "tag": "c:eggs"
+        },
+        "N": {
+            "item": "minecraft:nether_star"
+        },
+        "L": {
+            "item": "minecraft:leather"
+        }
+    },
+    "result": {
+        "id": "minecraft:piglin_spawn_egg",
+        "count": 1
+    }
+}

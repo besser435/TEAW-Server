@@ -1,0 +1,33 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+        "BMB",
+        "X#X",
+        "LNL"
+    ],
+    "key": {
+        "M": {
+            "item": "minecraft:moss_block"
+        },
+        "X": {
+            "item": "minecraft:mud"
+        },
+        "B": {
+            "item": "minecraft:bone"
+        },
+        "#": {
+            "tag": "c:eggs"
+        },
+        "N": {
+            "item": "minecraft:nether_star"
+        },
+        "L": {
+            "item": "minecraft:leather"
+        }
+    },
+    "result": {
+        "id": "minecraft:sniffer_egg",
+        "count": 2
+    }
+}

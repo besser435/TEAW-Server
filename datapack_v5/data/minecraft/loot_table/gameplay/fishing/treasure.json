@@ -1,0 +1,99 @@
+{
+    "type": "minecraft:fishing",
+    "pools": [
+        {
+            "bonus_rolls": 0.0,
+            "entries": [
+                {
+                    "weight": 8,
+                    "type": "minecraft:item",
+                    "name": "minecraft:name_tag"
+                },
+                {
+                    "weight": 8,
+                    "type": "minecraft:item",
+                    "name": "minecraft:saddle"
+                },
+                {
+                    "weight": 8,
+                    "type": "minecraft:item",
+                    "functions": [
+                        {
+                            "add": false,
+                            "damage": {
+                                "type": "minecraft:uniform",
+                                "max": 0.25,
+                                "min": 0.0
+                            },
+                            "function": "minecraft:set_damage"
+                        },
+                        {
+                            "function": "minecraft:enchant_with_levels",
+                            "levels": 30.0,
+                            "options": "#minecraft:on_random_loot"
+                        }
+                    ],
+                    "name": "minecraft:bow"
+                },
+                {
+                    "weight": 8,
+                    "type": "minecraft:item",
+                    "functions": [
+                        {
+                            "add": false,
+                            "damage": {
+                                "type": "minecraft:uniform",
+                                "max": 0.25,
+                                "min": 0.0
+                            },
+                            "function": "minecraft:set_damage"
+                        },
+                        {
+                            "function": "minecraft:enchant_with_levels",
+                            "levels": 30.0,
+                            "options": "#minecraft:on_random_loot"
+                        }
+                    ],
+                    "name": "minecraft:fishing_rod"
+                },
+                {
+                    "weight": 8,
+                    "type": "minecraft:item",
+                    "functions": [
+                        {
+                            "function": "minecraft:enchant_with_levels",
+                            "levels": 30.0,
+                            "options": "#minecraft:on_random_loot"
+                        }
+                    ],
+                    "name": "minecraft:book"
+                },
+                {
+                    "weight": 8,
+                    "type": "minecraft:item",
+                    "name": "minecraft:nautilus_shell"
+                },
+                {
+                    "weight": 3,
+                    "type": "minecraft:tag",
+                    "name": "teaw_tags:rare_discs",
+                    "expand": true
+                },
+                {
+                    "weight": 2,
+                    "type": "minecraft:tag",
+                    "name": "teaw_tags:armor_trims",
+                    "expand": true
+                },
+                {
+                    "weight": 1,
+                    "type": "minecraft:tag",
+                    "name": "teaw_tags:steed_armor",
+                    "expand": true
+                }
+            ],
+            "rolls": 1.0
+        }
+    ],
+    "random_sequence": "minecraft:gameplay/fishing/treasure"
+}

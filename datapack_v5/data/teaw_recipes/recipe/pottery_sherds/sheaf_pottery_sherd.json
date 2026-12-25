@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:stonecutting",
+    "ingredient": {
+        "item": "minecraft:brick"
+    },
+    "result": {
+        "id": "minecraft:sheaf_pottery_sherd",
+        "count": 1
+    }
+}

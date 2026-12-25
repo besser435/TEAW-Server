@@ -1,0 +1,24 @@
+{
+    "type": "create:mechanical_crafting",
+    "accept_mirrored": false,
+    "category": "misc",
+    "pattern": [
+        "APBPA"
+    ],
+    "key": {
+        "A": {
+            "item": "minecraft:amethyst_shard"
+        },
+        "B": {
+            "item": "minecraft:blaze_rod"
+        },
+        "P": {
+            "item": "minecraft:phantom_membrane"
+        }
+    },
+    "result": {
+        "count": 1,
+        "id": "minecraft:breeze_rod"
+    },
+    "show_notification": false
+}

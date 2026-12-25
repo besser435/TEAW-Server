@@ -1,0 +1,33 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+        "BSB",
+        "X#X",
+        "LDL"
+    ],
+    "key": {
+        "S": {
+            "item": "minecraft:seagrass"
+        },
+        "X": {
+            "tag": "minecraft:sand"
+        },
+        "B": {
+            "item": "minecraft:bone"
+        },
+        "#": {
+            "tag": "c:eggs"
+        },
+        "D": {
+            "item": "minecraft:diamond_block"
+        },
+        "L": {
+            "item": "minecraft:leather"
+        }
+    },
+    "result": {
+        "id": "minecraft:turtle_egg",
+        "count": 2
+    }
+}

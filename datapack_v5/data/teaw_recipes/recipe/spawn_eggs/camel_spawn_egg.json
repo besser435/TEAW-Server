@@ -1,0 +1,33 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+        "BCB",
+        "M#M",
+        "LDL"
+    ],
+    "key": {
+        "M": {
+            "item": "minecraft:melon_slice"
+        },
+        "C": {
+            "item": "minecraft:cactus"
+        },
+        "B": {
+            "item": "minecraft:bone"
+        },
+        "#": {
+            "tag": "c:eggs"
+        },
+        "D": {
+            "item": "minecraft:diamond_block"
+        },
+        "L": {
+            "item": "minecraft:leather"
+        }
+    },
+    "result": {
+        "id": "minecraft:camel_spawn_egg",
+        "count": 2
+    }
+}

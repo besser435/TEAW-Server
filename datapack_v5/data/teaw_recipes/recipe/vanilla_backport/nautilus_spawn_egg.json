@@ -1,0 +1,27 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+        "BCB",
+        "C#C",
+        "BDB"
+    ],
+    "key": {
+        "C": {
+            "item": "minecraft:tropical_fish"
+        },
+        "B": {
+            "item": "minecraft:bone_meal"
+        },
+        "#": {
+            "tag": "c:eggs"
+        },
+        "D": {
+            "item": "minecraft:diamond_block"
+        }
+    },
+    "result": {
+        "id": "minecraft:nautilus_spawn_egg",
+        "count": 1
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+        "BWB",
+        "W#W",
+        "MDM"
+    ],
+    "key": {
+        "W": {
+            "item": "minecraft:wheat"
+        },
+        "B": {
+            "item": "minecraft:bone"
+        },
+        "#": {
+            "tag": "c:eggs"
+        },
+        "D": {
+            "item": "minecraft:diamond_block"
+        },
+        "M": {
+            "item": "minecraft:bone_meal"
+        }
+    },
+    "result": {
+        "id": "minecraft:cow_spawn_egg",
+        "count": 2
+    }
+}

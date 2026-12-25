@@ -1,0 +1,30 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+        "SXS",
+        "X#X",
+        "BDB"
+    ],
+    "key": {
+        "S": {
+            "item": "minecraft:sulfur_spike"
+        },
+        "X": {
+            "item": "minecraft:gunpowder"
+        },
+        "#": {
+            "tag": "c:eggs"
+        },
+        "D": {
+            "item": "minecraft:diamond_block"
+        },
+        "B": {
+            "item": "minecraft:slime_ball"
+        }
+    },
+    "result": {
+        "id": "minecraft:sulfur_cube_spawn_egg",
+        "count": 1
+    }
+}

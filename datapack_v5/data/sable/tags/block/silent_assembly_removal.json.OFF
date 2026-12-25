@@ -1,0 +1,9 @@
+{
+    "replace": false,
+    "values": [
+        {
+            "id": "#teaw_tags:refinedstorage_blocks",
+            "required": false
+        }
+    ]
+}

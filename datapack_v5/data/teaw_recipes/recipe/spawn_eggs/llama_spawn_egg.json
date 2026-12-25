@@ -1,0 +1,33 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+        "BHB",
+        "W#W",
+        "LDL"
+    ],
+    "key": {
+        "H": {
+            "item": "minecraft:water_bucket"
+        },
+        "W": {
+            "item": "minecraft:wheat"
+        },
+        "B": {
+            "item": "minecraft:bone"
+        },
+        "#": {
+            "tag": "c:eggs"
+        },
+        "D": {
+            "item": "minecraft:diamond_block"
+        },
+        "L": {
+            "item": "minecraft:leather"
+        }
+    },
+    "result": {
+        "id": "minecraft:llama_spawn_egg",
+        "count": 2
+    }
+}

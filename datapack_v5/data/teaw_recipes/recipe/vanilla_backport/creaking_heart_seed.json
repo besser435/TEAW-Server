@@ -1,0 +1,21 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+        " L ",
+        " N ",
+        " L "
+    ],
+    "key": {
+        "L": {
+            "item": "minecraft:pale_oak_log"
+        },
+        "N": {
+            "item": "minecraft:nether_star"
+        }
+    },
+    "result": {
+        "id": "minecraft:creaking_heart",
+        "count": 1
+    }
+}

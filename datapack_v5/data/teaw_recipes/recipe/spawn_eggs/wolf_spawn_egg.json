@@ -1,0 +1,33 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+        "BMB",
+        "F#F",
+        "LDL"
+    ],
+    "key": {
+        "F": {
+            "item": "minecraft:rotten_flesh"
+        },
+        "M": {
+            "tag": "minecraft:wolf_food"
+        },
+        "B": {
+            "item": "minecraft:bone"
+        },
+        "#": {
+            "tag": "c:eggs"
+        },
+        "D": {
+            "item": "minecraft:diamond_block"
+        },
+        "L": {
+            "item": "minecraft:leather"
+        }
+    },
+    "result": {
+        "id": "minecraft:wolf_spawn_egg",
+        "count": 2
+    }
+}

@@ -1,0 +1,1413 @@
+{
+    "replace": false,
+    "values": [
+        {
+            "id": "refinedstorage:1024b_fluid_storage_block",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:16k_storage_block",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:1k_storage_block",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:256b_fluid_storage_block",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:4096b_fluid_storage_block",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:4k_storage_block",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:64b_fluid_storage_block",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:64k_storage_block",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:autocrafter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:autocrafter_manager",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:autocrafting_monitor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:black_autocrafter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:black_autocrafter_manager",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:black_autocrafting_monitor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:black_cable",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:black_constructor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:black_controller",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:black_crafting_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:black_creative_controller",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:black_destructor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:black_detector",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:black_disk_interface",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:black_exporter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:black_external_storage",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:black_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:black_importer",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:black_network_receiver",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:black_network_transmitter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:black_pattern_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:black_relay",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:black_security_manager",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:black_wireless_transmitter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:blue_autocrafter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:blue_autocrafter_manager",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:blue_autocrafting_monitor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:blue_cable",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:blue_constructor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:blue_controller",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:blue_crafting_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:blue_creative_controller",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:blue_destructor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:blue_detector",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:blue_disk_interface",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:blue_exporter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:blue_external_storage",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:blue_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:blue_importer",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:blue_network_receiver",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:blue_network_transmitter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:blue_pattern_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:blue_relay",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:blue_security_manager",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:blue_wireless_transmitter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:brown_autocrafter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:brown_autocrafter_manager",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:brown_autocrafting_monitor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:brown_cable",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:brown_constructor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:brown_controller",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:brown_crafting_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:brown_creative_controller",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:brown_destructor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:brown_detector",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:brown_disk_interface",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:brown_exporter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:brown_external_storage",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:brown_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:brown_importer",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:brown_network_receiver",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:brown_network_transmitter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:brown_pattern_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:brown_relay",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:brown_security_manager",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:brown_wireless_transmitter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:cable",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:constructor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:controller",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:crafting_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:creative_controller",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:creative_fluid_storage_block",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:creative_portable_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:creative_storage_block",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:cyan_autocrafter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:cyan_autocrafter_manager",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:cyan_autocrafting_monitor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:cyan_cable",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:cyan_constructor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:cyan_controller",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:cyan_crafting_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:cyan_creative_controller",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:cyan_destructor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:cyan_detector",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:cyan_disk_interface",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:cyan_exporter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:cyan_external_storage",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:cyan_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:cyan_importer",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:cyan_network_receiver",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:cyan_network_transmitter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:cyan_pattern_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:cyan_relay",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:cyan_security_manager",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:cyan_wireless_transmitter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:destructor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:detector",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:disk_drive",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:disk_interface",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:exporter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:external_storage",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:gray_autocrafter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:gray_autocrafter_manager",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:gray_autocrafting_monitor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:gray_controller",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:gray_crafting_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:gray_creative_controller",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:gray_detector",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:gray_disk_interface",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:gray_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:gray_network_receiver",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:gray_network_transmitter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:gray_pattern_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:gray_relay",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:gray_security_manager",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:gray_wireless_transmitter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:green_autocrafter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:green_autocrafter_manager",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:green_autocrafting_monitor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:green_cable",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:green_constructor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:green_controller",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:green_crafting_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:green_creative_controller",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:green_destructor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:green_detector",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:green_disk_interface",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:green_exporter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:green_external_storage",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:green_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:green_importer",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:green_network_receiver",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:green_network_transmitter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:green_pattern_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:green_relay",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:green_security_manager",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:green_wireless_transmitter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:importer",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:interface",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:light_blue_cable",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:light_blue_constructor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:light_blue_destructor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:light_blue_exporter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:light_blue_external_storage",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:light_blue_importer",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:light_gray_autocrafter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:light_gray_autocrafter_manager",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:light_gray_autocrafting_monitor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:light_gray_cable",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:light_gray_constructor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:light_gray_controller",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:light_gray_crafting_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:light_gray_creative_controller",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:light_gray_destructor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:light_gray_detector",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:light_gray_disk_interface",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:light_gray_exporter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:light_gray_external_storage",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:light_gray_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:light_gray_importer",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:light_gray_network_receiver",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:light_gray_network_transmitter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:light_gray_pattern_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:light_gray_relay",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:light_gray_security_manager",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:light_gray_wireless_transmitter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:lime_autocrafter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:lime_autocrafter_manager",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:lime_autocrafting_monitor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:lime_cable",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:lime_constructor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:lime_controller",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:lime_crafting_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:lime_creative_controller",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:lime_destructor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:lime_detector",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:lime_disk_interface",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:lime_exporter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:lime_external_storage",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:lime_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:lime_importer",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:lime_network_receiver",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:lime_network_transmitter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:lime_pattern_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:lime_relay",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:lime_security_manager",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:lime_wireless_transmitter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:machine_casing",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:magenta_autocrafter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:magenta_autocrafter_manager",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:magenta_autocrafting_monitor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:magenta_cable",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:magenta_constructor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:magenta_controller",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:magenta_crafting_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:magenta_creative_controller",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:magenta_destructor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:magenta_detector",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:magenta_disk_interface",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:magenta_exporter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:magenta_external_storage",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:magenta_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:magenta_importer",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:magenta_network_receiver",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:magenta_network_transmitter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:magenta_pattern_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:magenta_relay",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:magenta_security_manager",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:magenta_wireless_transmitter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:network_receiver",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:network_transmitter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:orange_autocrafter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:orange_autocrafter_manager",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:orange_autocrafting_monitor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:orange_cable",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:orange_constructor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:orange_controller",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:orange_crafting_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:orange_creative_controller",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:orange_destructor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:orange_detector",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:orange_disk_interface",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:orange_exporter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:orange_external_storage",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:orange_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:orange_importer",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:orange_network_receiver",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:orange_network_transmitter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:orange_pattern_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:orange_relay",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:orange_security_manager",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:orange_wireless_transmitter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:pattern_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:pink_autocrafter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:pink_autocrafter_manager",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:pink_autocrafting_monitor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:pink_cable",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:pink_constructor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:pink_controller",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:pink_crafting_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:pink_creative_controller",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:pink_destructor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:pink_detector",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:pink_disk_interface",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:pink_exporter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:pink_external_storage",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:pink_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:pink_importer",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:pink_network_receiver",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:pink_network_transmitter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:pink_pattern_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:pink_relay",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:pink_security_manager",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:pink_wireless_transmitter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:portable_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:purple_autocrafter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:purple_autocrafter_manager",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:purple_autocrafting_monitor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:purple_cable",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:purple_constructor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:purple_controller",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:purple_crafting_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:purple_creative_controller",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:purple_destructor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:purple_detector",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:purple_disk_interface",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:purple_exporter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:purple_external_storage",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:purple_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:purple_importer",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:purple_network_receiver",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:purple_network_transmitter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:purple_pattern_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:purple_relay",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:purple_security_manager",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:purple_wireless_transmitter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:red_autocrafter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:red_autocrafter_manager",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:red_autocrafting_monitor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:red_cable",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:red_constructor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:red_controller",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:red_crafting_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:red_creative_controller",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:red_destructor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:red_detector",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:red_disk_interface",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:red_exporter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:red_external_storage",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:red_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:red_importer",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:red_network_receiver",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:red_network_transmitter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:red_pattern_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:red_relay",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:red_security_manager",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:red_wireless_transmitter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:relay",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:security_manager",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:storage_monitor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:white_autocrafter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:white_autocrafter_manager",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:white_autocrafting_monitor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:white_cable",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:white_constructor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:white_controller",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:white_crafting_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:white_creative_controller",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:white_destructor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:white_detector",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:white_disk_interface",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:white_exporter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:white_external_storage",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:white_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:white_importer",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:white_network_receiver",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:white_network_transmitter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:white_pattern_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:white_relay",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:white_security_manager",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:white_wireless_transmitter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:wireless_transmitter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:yellow_autocrafter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:yellow_autocrafter_manager",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:yellow_autocrafting_monitor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:yellow_cable",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:yellow_constructor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:yellow_controller",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:yellow_crafting_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:yellow_creative_controller",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:yellow_destructor",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:yellow_detector",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:yellow_disk_interface",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:yellow_exporter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:yellow_external_storage",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:yellow_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:yellow_importer",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:yellow_network_receiver",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:yellow_network_transmitter",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:yellow_pattern_grid",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:yellow_relay",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:yellow_security_manager",
+            "required": false
+        },
+        {
+            "id": "refinedstorage:yellow_wireless_transmitter",
+            "required": false
+        }
+    ]
+}
