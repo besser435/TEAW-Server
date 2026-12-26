@@ -16,7 +16,7 @@ log_pack_ids = false
 	# The Create RS pack has a goofy download number on it on the Modrinth file
 	# We removed RS but might bring it back in the future, so leave it off for now
 	required = [
-		#"resourcepacks/Create_Style_for_Refined_Storage (1).zip"
+		"resourcepacks/Create_Style_for_Refined_Storage (1).zip"
 	]
 	# Check game log if log_pack_ids is set to true, you need to add the full IDs listed in there.
 	# Search for "# Listing Resource Packs #" inside the log

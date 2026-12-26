@@ -82,8 +82,8 @@ Misc:
 
 ## Cloudflare Tunnels
 Le tunnels:
+- TEAW Website on port 1852 at [toendallwars.org]([toendallwars.org) for HTTP `localhost:1852`
 - Bluemap on port 8100 at [map.toendallwars.org]([map.toendallwars.org) for HTTP `localhost:8100`
-- TEAW API on port 1850 at [tapi.toendallwars.org]([tapi.toendallwars.org) for HTTP `localhost:1850`
 - Crafty Panel on port 8443 for HTTPS `localhost:8443`
   - For the Crafty tunnel to work, `socks` in the tunnel connection settings needs to be enabled, along with `No TLS Verify` under
 TLS.

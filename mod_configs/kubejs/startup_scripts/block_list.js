@@ -29,13 +29,7 @@ global.RAW_BLOCKED_ITEMS = [
     'ironchest:trapped_obsidian_chest',
     'ironchest:diamond_to_obsidian_chest_upgrade',
 
-    // my friend tom
-    'toms_storage:inventory_proxy',     // Use the Create Connected one in case we remove tom
-    'toms_storage:filing_cabinet',      // Chunk ban waiting to happen with Create Contraptions
-    'toms_storage:wireless_terminal',   // Use Adv. Wireless Terminal
-    'toms_storage:open_crate',          // Storage Interface and a Create funnel
-
-    // Refined Storage - Has since been removed from the pack, but we might add it in the future so this is still here.
+    // Refined Storage
     // RS interfaces
     '#refinedstorage:constructors',
     '#refinedstorage:destructors',
@@ -44,6 +38,7 @@ global.RAW_BLOCKED_ITEMS = [
     '#refinedstorage:network_receivers',
     '#refinedstorage:disk_interfaces',
     'refinedstorage:wrench',    // Use Create wrench instead
+    'refinedstorage:network_card',
 
     // RS Controllers
     // Using RS without power, so they are not needed
