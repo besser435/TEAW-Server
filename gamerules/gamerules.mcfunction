@@ -14,7 +14,7 @@
 #gamerule spawn_phantoms false
 #gamerule spawn_patrols false
 
-gamerule playersSleepingPercentage 20
+gamerule playersSleepingPercentage 1
 
 gamerule disableRaids true
 
@@ -22,6 +22,7 @@ gamerule doWardenSpawning false
 gamerule doInsomnia false
 gamerule doPatrolSpawning false
 gamerule doFireTick false # Will cause lag in forests and be ugly. People should use saws instead. 
+gamerule mobGriefing false
 
 # Added by Vanilla Backport
 gamerule locatorBar false

@@ -168,7 +168,7 @@
 				#When a player group is chosen, claimed chunk protection makes an exception for projectiles owned by any player in the group spawning hostile mobs when they land (e.g. endermites). Protection might not work with projectiles from mods that don't implement this mod's API.
 				projectileHitHostileSpawn = "N"
 				#When a player group is chosen, claimed chunk protection makes an exception for projectiles owned by any player in the group spawning non-hostile mobs when they land (e.g. chicken). Protection might not work with projectiles from mods that don't implement this mod's API.
-				projectileHitFriendlySpawn = "N"
+				projectileHitFriendlySpawn = "E"
 				#When a player group is chosen, every player in the group can reclaim the chunk(s)
 				#that use this (sub-)config as their own. This is mainly meant for land plots you want other
 				#players to be able to take from you.
