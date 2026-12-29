@@ -1,0 +1,25 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "###",
+        "CXC",
+        "#G#"
+    ],
+    "key": {
+        "#": {
+            "item": "minecraft:stone"
+        },
+        "C": {
+            "item": "minecraft:quartz"
+        },
+        "X": {
+            "tag": "storagedrawers:drawers"
+        },
+        "G": {
+            "tag": "c:ingots/gold"
+        }
+    },
+    "result": {
+        "id": "storagedrawers:controller_io"
+    }
+}

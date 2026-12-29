@@ -1,0 +1,23 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+        "HS",
+        "NH"
+    ],
+    "key": {
+        "H": {
+            "item": "minecraft:honey_bottle"
+        },
+        "S": {
+            "item": "create:iron_sheet"
+        },
+        "N": {
+            "item": "minecraft:iron_nugget"
+        }
+    },
+    "result": {
+        "id": "simulated:honey_glue",
+        "count": 1
+    }
+}
