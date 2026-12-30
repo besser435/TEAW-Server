@@ -352,14 +352,14 @@
 			#Entities that can bypass all dropped item protection. Supports entity type tags.
 			#Supports patterns with special characters *, (, ) and |, where * matches anything, ( ) are used for grouping and | means OR.
 			#For example ["minecraft:(v|p)illager", "minecraft:*illager", "#minecraft:raiders"]
-			entitiesAllowedToGriefDroppedItems = []
+			entitiesAllowedToGriefDroppedItems = ["minecraft:villager", "minecraft:piglin"]
 			#(Forge-only option) Mobs that can grief entities/items but not blocks. This list is used when overriding the vanilla "mob griefing" game rule value.
 			#By default, the mod assumes that any "mob griefing" game rule check is meant for block protection.
 			#This means that the "Protect Blocks From Mobs" option might cause entity or item protection, if that's what the mob is trying to affect.
 			#By adding a mob to this list, you're removing the block protection check for it during the "mob griefing" game rule check.
 			#Supports entity type tags. Supports patterns with special characters *, (, ) and |, where * matches anything, ( ) are used for grouping and | means OR.
 			#For example ["minecraft:*illager", "minecraft:(v|p)illager", "#minecraft:raiders"]
-			nonBlockGriefingMobs = ["minecraft:*illager", "minecraft:(v|p)illager", "#minecraft:raiders"]
+			nonBlockGriefingMobs = ["minecraft:villager", "minecraft:piglin"]
 			#(Forge-only option) Mobs that can grief entities in ways other than attacking them, e.g. how evokers can change the color of sheep. This list is used when overriding the vanilla "mob griefing" game rule value.
 			#By default, the mod assumes that any "mob griefing" game rule check is meant for block protection only. Add a mob to this list if you want the entity protection option to be checked as well when the rule is checked.
 			#Check out the "nonBlockGriefingMobs" option if you want to also remove the default block protection check for the mob.
@@ -378,7 +378,7 @@
 			#Check out the "nonBlockGriefingMobs" option if you want to also remove the default block protection check for the mob.
 			#Supports patterns with special characters *, (, ) and |, where * matches anything, ( ) are used for grouping and | means OR.
 			#For example ["minecraft:(v|p)illager", "minecraft:*illager", "#minecraft:raiders"]
-			droppedItemGriefingMobs = ["minecraft:(v|p)illager", "minecraft:*illager", "#minecraft:raiders"]
+			droppedItemGriefingMobs = ["minecraft:villager", "minecraft:piglin"]
 			#Custom groups of entities that a player/claim config should be able to make block access exceptions for (e.g. letting sheep eat grass or endermen take blocks). Each group can consist of multiple entities and entity tags.
 			#The format for an entity group is <group ID>{<entities/tags/wildcards separated by ,>}.
 			#The group ID should consist of at most 32 characters that are letters A-Z, numbers 0-9 or the - and _ characters, e.g. "ePiC-GUYS98{minecraft:pig, minecraft:c(ow|at), #minecraft:beehive_inhabitors}".
