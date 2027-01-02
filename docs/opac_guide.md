@@ -1,5 +1,5 @@
 # Open Parties And Claims Guide for TEAW 5
-<sub>Updated 2026-12-26</sub>
+<sub>Updated 2027-1-1</sub>
 
 <!-- Take screenshots of menus with /tp {username} -8893 64 -2834 90 0 and then don't move the mouse-->
 
@@ -50,7 +50,7 @@ main hub for managing parties, claims, configs, groups, ranks, and more.
 
 
 ## Parties
-Create a party by clicking on the create button in the OPAC menu. Here you can give it a name, such as
+Create a party by clicking on the `Create` button in the main OPAC menu (if not in a party already). Here you can give it a name, such as
 the name of your geographical area or group name. You can also invite or kick people from the party and assign them ranks.
 
 > [!IMPORTANT]
