@@ -12,3 +12,10 @@ NativeEvents.onEvent($EntityMobGriefingEvent, event => {
         event.setCanGrief(true)
     }
 })
+
+
+
+// Zombies riding Zombie Horses can still spawn and they are very annoying.
+EntityEvents.checkSpawn('minecraft:zombie_horse', event => {
+    event.cancel();
+});
